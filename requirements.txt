@@ -1,0 +1,12 @@
+colorama
+geopandas
+gurobipy
+matplotlib
+mpl_toolkits
+networkx
+numpy
+osmnx
+pandas
+seaborn
+shapely
+tabulate

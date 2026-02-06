@@ -1,0 +1,12 @@
+colorama==0.4.4
+geopandas==1.1.0
+gurobipy==12.0.3
+matplotlib==3.10.3
+mpl_toolkits
+networkx==3.3
+numpy==2.2.6
+osmnx==2.0.4
+pandas==2.3.0
+seaborn==0.13.2
+shapely==2.0.6
+tabulate==0.9.0
